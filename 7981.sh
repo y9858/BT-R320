@@ -44,6 +44,7 @@ git clone --depth 1 https://github.com/sbwml/packages_lang_rust feeds/packages/l
 
 # 临时
 git clone --depth 1 https://github.com/yishengsss/luci-app-liushu package/luci-app-liushu
+sed -i 's/tcpdump-mini/tcpdump/g' package/luci-app-liushu/Makefile
 rm -rf feeds/packages/net/dufs/files/dufs.init
 curl -o feeds/packages/net/dufs/files/dufs.init https://raw.githubusercontent.com/y9858/Home-mod/refs/heads/main/dufs
 rm -rf feeds/luci/applications/luci-app-dufs/htdocs/luci-static/resources/view/dufs.js
