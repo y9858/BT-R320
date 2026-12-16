@@ -8,8 +8,8 @@ on:
 permissions: write-all
 
 env:
-  REPO_URL: https://github.com/chasey-dev/immortalwrt-mt798x-rebase.git
-  REPO_BRANCH: 25.12
+  REPO_URL: https://github.com/Yuzhii0718/immortalwrt-mt798x-6.6-padavanonly.git
+  REPO_BRANCH: openwrt-24.10-6.6
   CONFIG_FILE: 7981.config
   DIY_SCRIPT: 7981.sh
   CACHE_TOOLCHAIN: false
@@ -136,7 +136,7 @@ jobs:
         cd $OPENWRT_PATH/bin/targets/*/*
         cat sha256sums
         cp $OPENWRT_PATH/.config build.config
-        mv -f $OPENWRT_PATH/bin/packages/*/*/*.ipk packages
+        mv -f $OPENWRT_PATH/bin/packages/*/*/*.?pk packages
         tar -zcf Packages.tar.gz packages
         rm -rf packages *bl2.bin
         echo "FIRMWARE_PATH=$PWD" >> $GITHUB_ENV
